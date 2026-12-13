@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文本翻译工具</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>文本翻译</h2>
+        <div class="row">
+            <div class="block">
+                <label>原文</label>
+                <textarea id="sourceText" placeholder="粘贴要翻译的文字"></textarea>
+                <select id="sourceLang">
+                    <option value="auto">自动识别</option>
+                    <option value="zh">中文</option>
+                    <option value="en">英文</option>
+                </select>
+            </div>
+            <div class="block">
+                <label>译文</label>
+                <textarea id="targetText" readonly></textarea>
+                <select id="targetLang">
+                    <option value="en">英文</option>
+                    <option value="zh">中文</option>
+                </select>
+            </div>
+        </div>
+        <button id="translateBtn">开始翻译</button>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
